@@ -48,6 +48,7 @@
   ],
   "dependencies": {
     "grammy": "^1.42.0",
+    "https-proxy-agent": "7.0.6",
     "ws": "^8.18.0"
   },
   "devDependencies": {
